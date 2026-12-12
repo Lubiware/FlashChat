@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode local/user state
+**/xcuserdata/
+**/*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.xcuserdatad/
+
+# Xcode output and archives
+build/
+DerivedData/
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+*.hmap
+*.ipa
+*.app
+
+# Swift Package Manager build/cache (preserve Package.resolved if introduced)
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+.build/
+
+# CocoaPods: restored using Podfile + Podfile.lock
+Pods/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+*.cer
+*.key
+
+# Firebase: use each developer's own project configuration
+**/GoogleService-Info.plist
+
+# Temporary files
+*.swp
+*.swo
+*~
